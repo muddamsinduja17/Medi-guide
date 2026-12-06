@@ -1,0 +1,6 @@
+{
+  "name": "MediGuide",
+  "description": "Understand Your Symptoms. Don't Fear the Search. A calm, medically reviewed symptom checker built on Common First, Serious When Necessary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
