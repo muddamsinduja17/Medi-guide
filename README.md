@@ -1,4 +1,4 @@
-# MediGuide – AI-Powered Smart Symptom Checker 🩺
+# MediGuide –  Smart Symptom Checker 🩺
 
 MediGuide is an intelligent healthcare guidance application designed to help people understand their symptoms without unnecessary fear or confusion.
 
